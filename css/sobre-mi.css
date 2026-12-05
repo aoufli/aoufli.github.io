@@ -1,0 +1,32 @@
+/* Estils específics del perfil i del recorregut personal. */
+.about-copy {
+    border-left: 3px solid var(--lime);
+    padding-left: 26px;
+}
+
+.profile-aside {
+    transform: rotate(1deg);
+    box-shadow: 12px 12px 0 #f0dfd1;
+}
+
+.skill-box {
+    border-top: 3px solid #a1c861;
+}
+
+.skill-box:nth-child(2) {
+    border-top-color: var(--peach);
+}
+
+.skill-box:nth-child(3) {
+    border-top-color: var(--green);
+}
+
+@media (max-width: 760px) {
+    .about-copy {
+        padding-left: 18px;
+    }
+
+    .profile-aside {
+        transform: none;
+    }
+}

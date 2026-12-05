@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+  <rect width="640" height="400" fill="#dce6e1"/>
+  <rect x="94" y="35" width="452" height="332" rx="18" fill="#26372e"/>
+  <rect x="108" y="49" width="424" height="304" rx="10" fill="#fbfaf6"/>
+  <rect x="108" y="49" width="118" height="304" rx="10" fill="#e9eee2"/>
+  <circle cx="144" cy="84" r="15" fill="#355b4a"/>
+  <rect x="168" y="78" width="42" height="10" rx="5" fill="#617662"/>
+  <rect x="125" y="120" width="78" height="8" rx="4" fill="#b9c3b4"/>
+  <rect x="125" y="146" width="72" height="8" rx="4" fill="#b9c3b4"/>
+  <rect x="125" y="172" width="83" height="8" rx="4" fill="#b9c3b4"/>
+  <rect x="125" y="198" width="63" height="8" rx="4" fill="#b9c3b4"/>
+  <text x="253" y="88" fill="#26372e" font-family="Georgia,serif" font-size="22">Aquesta setmana</text>
+  <rect x="253" y="107" width="240" height="7" rx="4" fill="#d2d7cd"/>
+  <rect x="253" y="137" width="122" height="68" rx="7" fill="#f2dfb6"/>
+  <rect x="387" y="137" width="122" height="68" rx="7" fill="#d9e7d2"/>
+  <rect x="253" y="216" width="256" height="18" rx="5" fill="#f0eee7"/>
+  <circle cx="269" cy="225" r="5" fill="#7a9c51"/>
+  <rect x="282" y="222" width="108" height="6" rx="3" fill="#b4bbb0"/>
+  <rect x="253" y="245" width="256" height="18" rx="5" fill="#f0eee7"/>
+  <circle cx="269" cy="254" r="5" fill="#d98969"/>
+  <rect x="282" y="251" width="139" height="6" rx="3" fill="#b4bbb0"/>
+  <rect x="253" y="274" width="256" height="18" rx="5" fill="#f0eee7"/>
+  <circle cx="269" cy="283" r="5" fill="#7a9c51"/>
+  <rect x="282" y="280" width="97" height="6" rx="3" fill="#b4bbb0"/>
+</svg>

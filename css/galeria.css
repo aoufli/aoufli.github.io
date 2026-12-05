@@ -1,0 +1,17 @@
+/* Estils exclusius de la pàgina de galeria. */
+.gallery-grid {
+    align-items: flex-start;
+}
+
+.gallery-item {
+    border: 1px solid var(--line);
+    box-shadow: 0 8px 20px rgb(32 35 31 / 5%);
+}
+
+.gallery-item figcaption {
+    background: var(--surface);
+}
+
+.gallery-note {
+    border-radius: 0 4px 4px 0;
+}

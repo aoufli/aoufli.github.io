@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Posa't en contacte amb Ali Oufli per parlar d'idees, col·laboracions o projectes web.">
+    <title>Contacte | Ali Oufli — Portafoli</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contacte.css">
+</head>
+<body>
+    <a class="skip-link" href="#contingut">Ves al contingut</a>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navegació principal">
+            <a class="brand" href="index.html">AO<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="sobre-mi.html">Sobre mi</a></li>
+                <li><a href="projectes.html">Projectes</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contacte.html" aria-current="page">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contingut">
+        <section class="page-intro container">
+            <p class="eyebrow">Contacte</p>
+            <h1>Parlem de la teva <span>idea.</span></h1>
+            <p class="lead">Tens una pregunta, una proposta o simplement vols saludar? Escriu-me i en parlem.</p>
+        </section>
+
+        <section class="section container contact-layout">
+            <div class="contact-details">
+                <h2>Escriu-me</h2>
+                <p>M'agrada conèixer idees noves i col·laborar en projectes creatius.</p>
+                <div class="contact-detail">
+                    <span class="detail-label">Correu electrònic</span>
+                    <a href="mailto:ali.oufli@example.com">ali.oufli@example.com</a>
+                </div>
+                <div class="contact-detail">
+                    <span class="detail-label">Xarxes</span>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+                <aside class="form-note">
+                    <p><strong>Abans de publicar:</strong> canvia l'adreça de correu d'exemple per la teva adreça real al formulari i en aquesta pàgina.</p>
+                </aside>
+            </div>
+
+            <form class="contact-form" action="mailto:ali.oufli@example.com" method="post" enctype="text/plain">
+                <p class="form-required-note">Els camps marcats amb <span aria-hidden="true">*</span> són obligatoris.</p>
+                <div class="form-row">
+                    <label for="nom">Nom i cognoms <span aria-hidden="true">*</span></label>
+                    <input id="nom" name="nom" type="text" placeholder="p. ex. Maria Garcia" autocomplete="name" minlength="3" maxlength="80" pattern="[A-Za-zÀ-ÿ' -]{3,80}" title="Escriu el nom i els cognoms amb un mínim de 3 caràcters." required>
+                </div>
+                <div class="form-row">
+                    <label for="email">Adreça electrònica <span aria-hidden="true">*</span></label>
+                    <input id="email" name="email" type="email" placeholder="nom@exemple.cat" autocomplete="email" maxlength="120" required>
+                </div>
+                <div class="form-row">
+                    <label for="assumpte">Assumpte <span aria-hidden="true">*</span></label>
+                    <input id="assumpte" name="assumpte" type="text" placeholder="De què vols parlar?" minlength="3" maxlength="100" required>
+                </div>
+                <div class="form-row">
+                    <label for="missatge">Missatge <span aria-hidden="true">*</span></label>
+                    <textarea id="missatge" name="missatge" rows="6" placeholder="Explica'm una mica la teva idea..." minlength="10" maxlength="1000" required></textarea>
+                    <small>Entre 10 i 1.000 caràcters.</small>
+                </div>
+                <button class="button primary submit-button" type="submit">Envia el missatge <span aria-hidden="true">→</span></button>
+                <p class="form-footnote">L'enviament obre l'aplicació de correu configurada al teu dispositiu.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand footer-brand" href="index.html">AO<span>.</span></a>
+            <p>Fet amb curiositat · © 2026 Ali Oufli</p>
+            <div class="socials">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
