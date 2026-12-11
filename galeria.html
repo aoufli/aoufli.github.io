@@ -6,68 +6,95 @@
     <meta name="description" content="Galeria d'inspiració visual d'Ali Oufli amb il·lustracions originals sobre disseny i desenvolupament web.">
     <title>Galeria | Ali Oufli — Portafoli</title>
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/galeria.css">
+    <script src="js/idioma.js" defer></script>
 </head>
-<body>
-    <a class="skip-link" href="#contingut">Ves al contingut</a>
+<body data-page="gallery">
+    <a class="skip-link" href="#contingut" data-i18n="skipLink">Ves al contingut</a>
     <header class="site-header">
-        <nav class="nav container" aria-label="Navegació principal">
-            <a class="brand" href="index.html">AO<span>.</span></a>
+        <nav class="nav container" aria-label="Navegació principal" data-i18n-aria-label="mainNavigation">
+            <a class="brand" href="index.html">Ali Oufli <span>.</span></a>
             <ul class="nav-links">
-                <li><a href="index.html">Inici</a></li>
-                <li><a href="sobre-mi.html">Sobre mi</a></li>
-                <li><a href="projectes.html">Projectes</a></li>
-                <li><a href="galeria.html" aria-current="page">Galeria</a></li>
-                <li><a href="contacte.html">Contacte</a></li>
+                <li><a href="index.html" data-i18n="navHome">Inici</a></li>
+                <li><a href="sobre-mi.html" data-i18n="navAbout">Sobre mi</a></li>
+                <li><a href="projectes.html" data-i18n="navProjects">Projectes</a></li>
+                <li><a href="galeria.html" aria-current="page" data-i18n="navGallery">Galeria</a></li>
+                <li><a href="contacte.html" data-i18n="navContact">Contacte</a></li>
+                <li class="language-switcher">
+                    <button class="language-button" type="button" data-language="ca" aria-label="Català"
+                        title="Català" aria-pressed="false">
+                        <svg viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+                            <rect width="24" height="16" fill="#f8d62e" />
+                            <path d="M0 2h24M0 6h24M0 10h24M0 14h24" stroke="#c62828" stroke-width="1.5" />
+                        </svg>
+                    </button>
+                    <button class="language-button" type="button" data-language="es" aria-label="Español"
+                        title="Español" aria-pressed="false">
+                        <svg viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+                            <rect width="24" height="16" fill="#c60b1e" />
+                            <rect y="4" width="24" height="8" fill="#ffc400" />
+                        </svg>
+                    </button>
+                    <button class="language-button" type="button" data-language="en" aria-label="English"
+                        title="English" aria-pressed="false">
+                        <svg viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+                            <rect width="24" height="16" fill="#012169" />
+                            <path d="M0 0l24 16M24 0L0 16" stroke="#fff" stroke-width="3.5" />
+                            <path d="M0 0l24 16M24 0L0 16" stroke="#c8102e" stroke-width="1.3" />
+                            <path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5" />
+                            <path d="M12 0v16M0 8h24" stroke="#c8102e" stroke-width="2.5" />
+                        </svg>
+                    </button>
+                </li>
             </ul>
         </nav>
     </header>
 
     <main id="contingut">
         <section class="page-intro container">
-            <p class="eyebrow">Galeria d'inspiració</p>
-            <h1>Idees en <span>imatges.</span></h1>
-            <p class="lead">Una petita col·lecció d'il·lustracions originals sobre els espais, les eines i les formes que m'inspiren quan dissenyo per al web.</p>
+            <p class="eyebrow" data-i18n="galleryEyebrow">Galeria d'inspiració</p>
+            <h1><span class="title-start" data-i18n="galleryTitleStart">Idees en </span><span data-i18n="galleryTitleHighlight">imatges.</span></h1>
+            <p class="lead" data-i18n="galleryLead">Una petita col·lecció d'il·lustracions originals sobre els espais, les eines i les formes que m'inspiren quan dissenyo per al web.</p>
         </section>
 
-        <section class="section container" aria-label="Galeria de disseny i desenvolupament">
+        <section class="section container" aria-label="Galeria de disseny i desenvolupament"
+            data-i18n-aria-label="gallerySectionLabel">
             <!-- La graella flexible adapta les targetes a l'amplada disponible. -->
             <div class="gallery-grid">
                 <figure class="gallery-item">
-                    <img src="imatges/portada.svg" alt="Ordinador amb una pàgina web oberta sobre un escriptori">
-                    <figcaption><span>01</span> Un espai digital</figcaption>
+                    <img src="imatges/portada.svg" alt="Ordinador amb una pàgina web oberta sobre un escriptori" data-i18n-alt="galleryImageOneAlt">
+                    <figcaption><span>01</span> <span data-i18n="galleryCaptionOne">Un espai digital</span></figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    <img src="imatges/escriptori.svg" alt="Llibreta, llapis i ordinador preparats per treballar">
-                    <figcaption><span>02</span> Eines per crear</figcaption>
+                    <img src="imatges/escriptori.svg" alt="Llibreta, llapis i ordinador preparats per treballar" data-i18n-alt="galleryImageTwoAlt">
+                    <figcaption><span>02</span> <span data-i18n="galleryCaptionTwo">Eines per crear</span></figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    <img src="imatges/web-personal.svg" alt="Composició d'una pàgina web personal amb targetes i menús">
-                    <figcaption><span>03</span> Disseny web</figcaption>
+                    <img src="imatges/web-personal.svg" alt="Composició d'una pàgina web personal amb targetes i menús" data-i18n-alt="galleryImageThreeAlt">
+                    <figcaption><span>03</span> <span data-i18n="galleryCaptionThree">Disseny web</span></figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    <img src="imatges/identitat.svg" alt="Paleta de colors i formes geomètriques per a una identitat visual">
-                    <figcaption><span>04</span> Color i identitat</figcaption>
+                    <img src="imatges/identitat.svg" alt="Paleta de colors i formes geomètriques per a una identitat visual" data-i18n-alt="galleryImageFourAlt">
+                    <figcaption><span>04</span> <span data-i18n="galleryCaptionFour">Color i identitat</span></figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    <img src="imatges/interficie.svg" alt="Pantalla d'una aplicació per planificar activitats">
-                    <figcaption><span>05</span> Interfícies clares</figcaption>
+                    <img src="imatges/interficie.svg" alt="Pantalla d'una aplicació per planificar activitats" data-i18n-alt="galleryImageFiveAlt">
+                    <figcaption><span>05</span> <span data-i18n="galleryCaptionFive">Interfícies clares</span></figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    <img src="imatges/codi.svg" alt="Fragments de codi HTML i CSS en una pantalla">
-                    <figcaption><span>06</span> Aprendre fent</figcaption>
+                    <img src="imatges/codi.svg" alt="Fragments de codi HTML i CSS en una pantalla" data-i18n-alt="galleryImageSixAlt">
+                    <figcaption><span>06</span> <span data-i18n="galleryCaptionSix">Aprendre fent</span></figcaption>
                 </figure>
             </div>
         </section>
 
         <aside class="container gallery-note">
-            <p><strong>Una nota sobre les imatges:</strong> les il·lustracions d'aquesta galeria s'han creat per a aquest portafoli i es guarden localment a la carpeta <code>imatges/</code>.</p>
+            <p><strong data-i18n="galleryNoteTitle">Una nota sobre les imatges:</strong> <span data-i18n="galleryNoteBeforeCode">les il·lustracions d'aquesta galeria s'han creat per a aquest portafoli i es guarden localment a la carpeta</span> <code>imatges/</code>.</p>
         </aside>
     </main>
 
     <footer class="site-footer">
         <div class="container footer-inner">
-            <a class="brand footer-brand" href="index.html">AO<span>.</span></a>
+            <a class="brand footer-brand" href="index.html">Ali Oufli <span>.</span></a>
             <p>© 2026 Ali Oufli</p>
             <div class="socials">
                 <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>

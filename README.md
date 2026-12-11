@@ -1,8 +1,10 @@
 # Portafoli d'Ali Oufli
 
-**Cicle formatiu:** ASIX
+**Autor:** Ali Oufli
+**Cicle formatiu:** Administració de Sistemes Informàtics en Xarxa (ASIX)
+**Mòdul:** M0373 — Llenguatge de marques i sistemes de gestió de la informació
 
-Portafoli personal estàtic en català, construït amb HTML i CSS. Les cinc pàgines comparteixen la mateixa navegació i peu de pàgina, però cadascuna també carrega el seu propi full d'estils específic.
+Portafoli personal estàtic en català, espanyol i anglès, construït amb HTML5, CSS3 i JavaScript. Les cinc pàgines comparteixen la mateixa navegació i peu de pàgina i carreguen un full d'estils compartit i un CSS específic.
 
 ## Estructura
 
@@ -14,19 +16,18 @@ aoufli.github.io/
 ├── galeria.html
 ├── contacte.html
 ├── css/
-│   ├── styles.css
-│   ├── index.css
-│   ├── sobre-mi.css
-│   ├── projectes.css
-│   ├── galeria.css
-│   └── contacte.css
-└── imatges/
-    ├── codi.svg
-    ├── escriptori.svg
-    ├── identitat.svg
-    ├── interficie.svg
-    ├── portada.svg
-    └── web-personal.svg
+│   └── styles.css
+├── js/
+│   └── idioma.js
+├── imatges/
+│   ├── codi.svg
+│   ├── escriptori.svg
+│   ├── identitat.svg
+│   ├── interficie.svg
+│   ├── portada.svg
+│   └── web-personal.svg
+└── informe/
+    └── informe.html
 ```
 
 ## Visualització
@@ -35,9 +36,8 @@ Obre `index.html` al navegador o publica la carpeta amb GitHub Pages. No cal ins
 
 ## Personalització abans de publicar
 
-- Revisa els projectes, les habilitats i les dades personals perquè reflecteixin la teva experiència real.
-- A `contacte.html`, substitueix `ali.oufli@example.com` per la teva adreça real. El formulari utilitza `mailto:` i obre l'aplicació de correu del visitant; no envia dades a cap servidor.
-- Canvia els enllaços socials genèrics pels teus perfils públics.
+- El formulari utilitza `mailto:` i obre l'aplicació de correu del visitant; no envia dades a cap servidor.
+- Revisa les adreces i els perfils socials abans de publicar.
 - Actualitza els textos alternatius quan canviïs les il·lustracions.
 
 La taula de projectes és a `projectes.html`; la galeria de sis il·lustracions és a `galeria.html`.
